@@ -1,8 +1,8 @@
 {
-  "baladIdx": 57,
-  "chapshooIdx": 111,
-  "divarIdx": 15,
-  "aparatIdx": 5,
+  "baladIdx": 75,
+  "chapshooIdx": 0,
+  "divarIdx": 1,
+  "aparatIdx": 1,
   "baladRecQueue": [],
   "checkedKeys": [
     "divar:galOJ6E4",
@@ -2486,7 +2486,13 @@
     "divar:waPAg_KQ",
     "divar:gacHdnp1",
     "divar:gawswQAk",
-    "divar:gauLsn2T"
+    "divar:gauLsn2T",
+    "divar:gapraW_c",
+    "divar:waOI6QSG",
+    "divar:waKgI5ku",
+    "divar:waH0yUbz",
+    "divar:waN4m54u",
+    "chapshoo:%da%86%d8%a7%d9%be-%d8%aa%d8%a7%d9%85%d9%be%d9%88-%da%a9%d9%84%db%8c%d8%b4%d9%87-%d8%aa%d8%a7%d9%85%d9%be%d9%88-%d8%ad%da%a9-%d9%88%d8%a8%d8%b1%d8%b4-%d9%84%db%8c%d8%b2%d8%b1"
   ],
-  "updatedAt": "2026-12-02T05:01:57.452Z"
+  "updatedAt": "2026-12-02T10:49:27.873Z"
 }
