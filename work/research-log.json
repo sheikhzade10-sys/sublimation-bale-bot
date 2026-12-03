@@ -1,5 +1,20 @@
 [
   {
+    "cycleId": "CYCLE-0058",
+    "timestamp": "2026-12-03T15:03:45.383Z",
+    "isoTimestamp": "2026-12-03T15:03:45.383Z",
+    "targetCity": "تهران- تهران",
+    "sourcesChecked": [
+      "https://balad.ir/p/فروشگاه-لباس-ورزشی-اسپیتا-اسپرت_sporting-goods-store-2fWuQW4Hr4idet"
+    ],
+    "newLeadsAdded": 1,
+    "newProspectsAdded": 0,
+    "newSourcesAdded": 0,
+    "newCreativeIdea": "پایش زنده چندمنبعی با حافظه پایدار نشانگر: API مستقیم نقشه بلد (۶۴۸ جست‌وجوی شهری + پیشنهادهای مرتبط)، خزنده عمیق چاپشو (۱۱۰ صفحه)، API دیوار و API آپارات",
+    "limitations": "سهمیه حداقل ۲ کارت جدید در این نوبت تکمیل شد (1 کارت جدید ثبت و به بله ارسال شد).",
+    "nextStep": "توقف ۲ ساعته و شروع نوبت بعدی رأس ۲ ساعت آینده"
+  },
+  {
     "cycleId": "CYCLE-0057",
     "timestamp": "2026-12-03T05:40:05.289Z",
     "isoTimestamp": "2026-12-03T05:40:05.289Z",
