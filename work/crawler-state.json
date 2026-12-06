@@ -1,8 +1,8 @@
 {
-  "baladIdx": 381,
-  "chapshooIdx": 3,
-  "divarIdx": 3,
-  "aparatIdx": 3,
+  "baladIdx": 399,
+  "chapshooIdx": 27,
+  "divarIdx": 9,
+  "aparatIdx": 9,
   "baladRecQueue": [],
   "checkedKeys": [
     "divar:galOJ6E4",
@@ -2696,7 +2696,10 @@
     "divar:waUgPXkh",
     "divar:waU0lWTJ",
     "chapshoo:tampo-printing-laser-engraving",
-    "divar:waVYxCYK"
+    "divar:waVYxCYK",
+    "chapshoo:velvet-satin-fabric-printing",
+    "divar:waVgamE9",
+    "divar:waVIXlEQ"
   ],
-  "updatedAt": "2026-12-06T18:18:45.945Z"
+  "updatedAt": "2026-12-06T21:52:07.975Z"
 }
