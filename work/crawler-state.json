@@ -1,8 +1,8 @@
 {
-  "baladIdx": 417,
-  "chapshooIdx": 51,
-  "divarIdx": 15,
-  "aparatIdx": 5,
+  "baladIdx": 435,
+  "chapshooIdx": 75,
+  "divarIdx": 1,
+  "aparatIdx": 1,
   "baladRecQueue": [],
   "checkedKeys": [
     "divar:galOJ6E4",
@@ -2699,7 +2699,11 @@
     "divar:waVYxCYK",
     "chapshoo:velvet-satin-fabric-printing",
     "divar:waVgamE9",
-    "divar:waVIXlEQ"
+    "divar:waVIXlEQ",
+    "chapshoo:%da%86%d8%a7%d9%be-%d8%aa%d8%a7%d9%85%d9%be%d9%88-%d9%88%d8%ad%da%a9-%d9%84%db%8c%d8%b2%d8%b1%db%8c-%d8%b3%d8%a7%d8%ae%d8%aa-%da%a9%d9%84%db%8c%d8%b4%d9%87",
+    "chapshoo:elma-glass-label",
+    "chapshoo:hoonam-printing-packaging",
+    "divar:waVkKrSO"
   ],
-  "updatedAt": "2026-12-07T01:29:51.590Z"
+  "updatedAt": "2026-12-07T03:29:13.514Z"
 }
