@@ -1,8 +1,8 @@
 {
-  "baladIdx": 507,
-  "chapshooIdx": 36,
-  "divarIdx": 5,
-  "aparatIdx": 5,
+  "baladIdx": 525,
+  "chapshooIdx": 60,
+  "divarIdx": 11,
+  "aparatIdx": 1,
   "baladRecQueue": [],
   "checkedKeys": [
     "divar:galOJ6E4",
@@ -2716,7 +2716,10 @@
     "divar:waSsIYQl",
     "divar:waXEBuV1",
     "chapshoo:khavar-graphic-ctp",
-    "chapshoo:botriman-glass-bottles"
+    "chapshoo:botriman-glass-bottles",
+    "chapshoo:%d8%b5%d9%86%d8%a7%db%8c%d8%b9-%da%86%d8%a7%d9%be-%d9%88-%d8%a8%d8%b3%d8%aa%d9%87%d8%a8%d9%86%d8%af%db%8c-%d8%a2%d8%b1%d8%aa%db%8c%d9%86",
+    "chapshoo:rayan-label-shrink-sleeve",
+    "chapshoo:%da%86%d8%a7%d9%be-%d8%aa%d9%82%d9%88%db%8c%d9%85-%d9%88-%d8%b3%d8%b1%d8%b1%d8%b3%db%8c%d8%af-%da%86%d8%a7%d9%be-%d8%a7%d9%81%d8%b3%d8%aa"
   ],
-  "updatedAt": "2026-12-08T05:00:31.952Z"
+  "updatedAt": "2026-12-08T12:24:18.216Z"
 }
