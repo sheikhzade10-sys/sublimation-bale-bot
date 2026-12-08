@@ -1,8 +1,8 @@
 {
-  "baladIdx": 489,
-  "chapshooIdx": 12,
-  "divarIdx": 19,
-  "aparatIdx": 9,
+  "baladIdx": 507,
+  "chapshooIdx": 36,
+  "divarIdx": 5,
+  "aparatIdx": 5,
   "baladRecQueue": [],
   "checkedKeys": [
     "divar:galOJ6E4",
@@ -2714,7 +2714,9 @@
     "divar:waW8HmUk",
     "divar:waWIISIP",
     "divar:waSsIYQl",
-    "divar:waXEBuV1"
+    "divar:waXEBuV1",
+    "chapshoo:khavar-graphic-ctp",
+    "chapshoo:botriman-glass-bottles"
   ],
-  "updatedAt": "2026-12-08T00:48:26.632Z"
+  "updatedAt": "2026-12-08T05:00:31.952Z"
 }
