@@ -1,8 +1,8 @@
 {
-  "baladIdx": 597,
-  "chapshooIdx": 21,
-  "divarIdx": 15,
-  "aparatIdx": 5,
+  "baladIdx": 615,
+  "chapshooIdx": 45,
+  "divarIdx": 1,
+  "aparatIdx": 1,
   "baladRecQueue": [],
   "checkedKeys": [
     "divar:galOJ6E4",
@@ -2726,7 +2726,11 @@
     "divar:waXAZh_r",
     "aparat:wjf4jij",
     "divar:ga9nZ67l",
-    "divar:waX0wbjb"
+    "divar:waX0wbjb",
+    "chapshoo:gashta-sanat-mashhad",
+    "chapshoo:mehrneshan",
+    "chapshoo:kimia-gostar-hotmelt",
+    "chapshoo:aral-roll"
   ],
-  "updatedAt": "2026-12-09T13:42:18.005Z"
+  "updatedAt": "2026-12-09T20:54:35.118Z"
 }
