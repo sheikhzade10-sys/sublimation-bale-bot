@@ -1,8 +1,8 @@
 {
-  "baladIdx": 615,
-  "chapshooIdx": 45,
-  "divarIdx": 1,
-  "aparatIdx": 1,
+  "baladIdx": 633,
+  "chapshooIdx": 69,
+  "divarIdx": 7,
+  "aparatIdx": 7,
   "baladRecQueue": [],
   "checkedKeys": [
     "divar:galOJ6E4",
@@ -2730,7 +2730,14 @@
     "chapshoo:gashta-sanat-mashhad",
     "chapshoo:mehrneshan",
     "chapshoo:kimia-gostar-hotmelt",
-    "chapshoo:aral-roll"
+    "chapshoo:aral-roll",
+    "divar:waZcJsm-",
+    "divar:waZE4q_D",
+    "chapshoo:karya-polymer",
+    "chapshoo:azar-hologram-chakavak",
+    "chapshoo:chap-pishtaz",
+    "chapshoo:jangal-publishing",
+    "chapshoo:afarang-padideh-honar"
   ],
-  "updatedAt": "2026-12-09T20:54:35.118Z"
+  "updatedAt": "2026-12-10T04:39:59.136Z"
 }
