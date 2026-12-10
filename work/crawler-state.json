@@ -1,8 +1,8 @@
 {
-  "baladIdx": 633,
-  "chapshooIdx": 69,
-  "divarIdx": 7,
-  "aparatIdx": 7,
+  "baladIdx": 3,
+  "chapshooIdx": 93,
+  "divarIdx": 13,
+  "aparatIdx": 3,
   "baladRecQueue": [],
   "checkedKeys": [
     "divar:galOJ6E4",
@@ -2737,7 +2737,11 @@
     "chapshoo:azar-hologram-chakavak",
     "chapshoo:chap-pishtaz",
     "chapshoo:jangal-publishing",
-    "chapshoo:afarang-padideh-honar"
+    "chapshoo:afarang-padideh-honar",
+    "divar:gaLSEBDn",
+    "divar:ga8WtJV8",
+    "divar:ga4HDn4r",
+    "divar:waEQSdq6"
   ],
-  "updatedAt": "2026-12-10T04:39:59.136Z"
+  "updatedAt": "2026-12-10T10:23:28.543Z"
 }
