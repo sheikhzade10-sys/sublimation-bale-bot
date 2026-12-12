@@ -1,9 +1,20 @@
 {
-  "baladIdx": 93,
-  "chapshooIdx": 78,
-  "divarIdx": 3,
-  "aparatIdx": 3,
-  "baladRecQueue": [],
+  "baladIdx": 111,
+  "chapshooIdx": 102,
+  "divarIdx": 9,
+  "aparatIdx": 9,
+  "baladRecQueue": [
+    "6LAkacDLGDkzbV",
+    "23SuigirkAW0LT",
+    "6nku9oEZbtSMuM",
+    "1jQHKNIAYG3Lrg",
+    "2nDK89a1hq6RU0",
+    "6uAUxicpBgAqDp",
+    "7cHVqAFZbhkkOH",
+    "4Un6EFrHgswugh",
+    "5rMpkQvplyKGu4",
+    "3jxNbaG83Ch86f"
+  ],
   "checkedKeys": [
     "divar:galOJ6E4",
     "divar:gaKHg0oV",
@@ -2750,7 +2761,22 @@
     "divar:gaNMxUkM",
     "divar:gaNPgqVg",
     "divar:wacsEUNP",
-    "aparat:zrmTG"
+    "aparat:zrmTG",
+    "balad:10GyK49SodI75N",
+    "balad:1XNlnRsiOXM4OT",
+    "balad:PtZ4Ytb0lzdEsD",
+    "balad:3cJ75gOs2usJuZ",
+    "balad:PJnxKQ1FIDg8PiC",
+    "balad:6kXGBBumwt3goB",
+    "balad:5iNl0g89rHv9XH",
+    "balad:5UUSL1DNizLLEF",
+    "balad:3rV3sSxTjE7XdR",
+    "balad:512IhnWsI2m4G3",
+    "balad:15HtbqiZnDerV0",
+    "balad:4LOLWDrOK4ecu9",
+    "balad:5gsJDlxZpVBUEN",
+    "balad:6QzvkBsgUWy6uH",
+    "balad:6067m7eINtbgdq"
   ],
-  "updatedAt": "2026-12-12T04:32:52.907Z"
+  "updatedAt": "2026-12-12T14:46:35.876Z"
 }
