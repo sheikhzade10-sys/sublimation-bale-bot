@@ -1,8 +1,8 @@
 {
-  "baladIdx": 147,
-  "chapshooIdx": 15,
-  "divarIdx": 1,
-  "aparatIdx": 1,
+  "baladIdx": 165,
+  "chapshooIdx": 39,
+  "divarIdx": 7,
+  "aparatIdx": 7,
   "baladRecQueue": [],
   "checkedKeys": [
     "divar:galOJ6E4",
@@ -2822,7 +2822,10 @@
     "balad:5DnsYGw454nFgJ",
     "balad:7iyXQz2n5RaH4q",
     "balad:4fCKqLr923JSlz",
-    "balad:5zmxgwcSQk13xL"
+    "balad:5zmxgwcSQk13xL",
+    "chapshoo:offset-ink-printing-supplies",
+    "chapshoo:thermal-lamination-tehran",
+    "chapshoo:thermal-lamination-film-roll"
   ],
-  "updatedAt": "2026-12-13T06:25:22.415Z"
+  "updatedAt": "2026-12-13T09:18:49.218Z"
 }
