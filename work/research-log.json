@@ -1,5 +1,20 @@
 [
   {
+    "cycleId": "CYCLE-0061",
+    "timestamp": "2026-12-17T21:31:29.360Z",
+    "isoTimestamp": "2026-12-17T21:31:29.360Z",
+    "targetCity": "تهران",
+    "sourcesChecked": [
+      "https://chapshoo.com/ad/%da%86%d8%a7%d9%be-%d8%aa%d8%b1%d8%a7%d9%86%d8%b3%d9%81%d8%b1-%d8%ad%d8%b1%d8%a7%d8%b1%d8%aa%db%8c-%d9%be%d9%88%d8%b4%d8%a7%da%a9-%d8%af%d8%b1-%d8%a8%d8%a7%d8%b2%d8%a7%d8%b1-%d8%aa%d9%87%d8%b1%d8%a7/"
+    ],
+    "newLeadsAdded": 1,
+    "newProspectsAdded": 0,
+    "newSourcesAdded": 0,
+    "newCreativeIdea": "پایش زنده چندمنبعی با حافظه پایدار نشانگر: API مستقیم نقشه بلد (۶۴۸ جست‌وجوی شهری + پیشنهادهای مرتبط)، خزنده عمیق چاپشو (۱۱۰ صفحه)، API دیوار و API آپارات",
+    "limitations": "سهمیه حداقل ۲ کارت جدید در این نوبت تکمیل شد (1 کارت جدید ثبت و به بله ارسال شد).",
+    "nextStep": "توقف ۲ ساعته و شروع نوبت بعدی رأس ۲ ساعت آینده"
+  },
+  {
     "cycleId": "CYCLE-0060",
     "timestamp": "2026-12-12T14:46:35.882Z",
     "isoTimestamp": "2026-12-12T14:46:35.882Z",
