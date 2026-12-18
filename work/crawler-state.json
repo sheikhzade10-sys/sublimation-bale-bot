@@ -1,8 +1,8 @@
 {
-  "baladIdx": 615,
-  "chapshooIdx": 99,
-  "divarIdx": 17,
-  "aparatIdx": 7,
+  "baladIdx": 633,
+  "chapshooIdx": 123,
+  "divarIdx": 3,
+  "aparatIdx": 3,
   "baladRecQueue": [],
   "checkedKeys": [
     "divar:galOJ6E4",
@@ -2897,7 +2897,8 @@
     "chapshoo:%da%86%d8%a7%d9%be-%d9%81%d9%84%d8%aa-%d8%a8%d8%af-%d8%af%d8%b1-%d8%a7%d8%b5%d9%81%d9%87%d8%a7%d9%86",
     "chapshoo:artin-print-packaging",
     "divar:ga9rXcJk",
-    "chapshoo:tarh-kohan"
+    "chapshoo:tarh-kohan",
+    "divar:wab0fd33"
   ],
-  "updatedAt": "2026-12-18T18:52:42.683Z"
+  "updatedAt": "2026-12-18T20:06:58.145Z"
 }
