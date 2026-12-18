@@ -1,8 +1,8 @@
 {
-  "baladIdx": 633,
-  "chapshooIdx": 123,
-  "divarIdx": 3,
-  "aparatIdx": 3,
+  "baladIdx": 3,
+  "chapshooIdx": 12,
+  "divarIdx": 9,
+  "aparatIdx": 9,
   "baladRecQueue": [],
   "checkedKeys": [
     "divar:galOJ6E4",
@@ -2900,5 +2900,5 @@
     "chapshoo:tarh-kohan",
     "divar:wab0fd33"
   ],
-  "updatedAt": "2026-12-18T20:06:58.145Z"
+  "updatedAt": "2026-12-18T23:41:53.805Z"
 }
