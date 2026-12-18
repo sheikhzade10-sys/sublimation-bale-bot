@@ -1,8 +1,8 @@
 {
-  "baladIdx": 597,
-  "chapshooIdx": 75,
-  "divarIdx": 11,
-  "aparatIdx": 1,
+  "baladIdx": 615,
+  "chapshooIdx": 99,
+  "divarIdx": 17,
+  "aparatIdx": 7,
   "baladRecQueue": [],
   "checkedKeys": [
     "divar:galOJ6E4",
@@ -2895,7 +2895,9 @@
     "chapshoo:silk-screen-as3050",
     "chapshoo:tampo-at200",
     "chapshoo:%da%86%d8%a7%d9%be-%d9%81%d9%84%d8%aa-%d8%a8%d8%af-%d8%af%d8%b1-%d8%a7%d8%b5%d9%81%d9%87%d8%a7%d9%86",
-    "chapshoo:artin-print-packaging"
+    "chapshoo:artin-print-packaging",
+    "divar:ga9rXcJk",
+    "chapshoo:tarh-kohan"
   ],
-  "updatedAt": "2026-12-18T14:26:55.299Z"
+  "updatedAt": "2026-12-18T18:52:42.683Z"
 }
