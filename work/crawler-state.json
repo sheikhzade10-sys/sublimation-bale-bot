@@ -1,8 +1,8 @@
 {
-  "baladIdx": 579,
-  "chapshooIdx": 51,
-  "divarIdx": 5,
-  "aparatIdx": 5,
+  "baladIdx": 597,
+  "chapshooIdx": 75,
+  "divarIdx": 11,
+  "aparatIdx": 1,
   "baladRecQueue": [],
   "checkedKeys": [
     "divar:galOJ6E4",
@@ -2885,7 +2885,17 @@
     "chapshoo:puff-transfer-sheet",
     "chapshoo:dtf-print-tehran",
     "chapshoo:%da%86%d8%a7%d9%be-%d8%a2%d9%86%d9%84%d8%a7%db%8c%d9%86-%d9%be%db%8c%da%a9-%d9%be%d8%b1%db%8c%d9%86%d8%aa",
-    "chapshoo:3d-transfer-print"
+    "chapshoo:3d-transfer-print",
+    "chapshoo:uv-a3-printer",
+    "chapshoo:diary-hardcover-arsham",
+    "chapshoo:desk-calendar-arsham",
+    "chapshoo:metallic-label-mashhad",
+    "chapshoo:uv-label-mashhad",
+    "chapshoo:doming-label-mashhad",
+    "chapshoo:silk-screen-as3050",
+    "chapshoo:tampo-at200",
+    "chapshoo:%da%86%d8%a7%d9%be-%d9%81%d9%84%d8%aa-%d8%a8%d8%af-%d8%af%d8%b1-%d8%a7%d8%b5%d9%81%d9%87%d8%a7%d9%86",
+    "chapshoo:artin-print-packaging"
   ],
-  "updatedAt": "2026-12-18T12:41:59.756Z"
+  "updatedAt": "2026-12-18T14:26:55.299Z"
 }
