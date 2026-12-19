@@ -1,15 +1,9 @@
 {
-  "baladIdx": 111,
-  "chapshooIdx": 21,
-  "divarIdx": 5,
-  "aparatIdx": 5,
-  "baladRecQueue": [
-    "2UtXNIVFSTRiOn",
-    "21pgmmuFpMAAT7",
-    "2zicgMQnb6s5NX",
-    "1e9vBDRDfQUeB0",
-    "4mC5Xqr4mFDB3a"
-  ],
+  "baladIdx": 129,
+  "chapshooIdx": 45,
+  "divarIdx": 11,
+  "aparatIdx": 1,
+  "baladRecQueue": [],
   "checkedKeys": [
     "divar:galOJ6E4",
     "divar:gaKHg0oV",
@@ -2927,7 +2921,35 @@
     "balad:3rTlEHmZwrS9ry",
     "balad:40b2aggwBRtUhd",
     "balad:2lBR3UgKHMnhi3",
-    "balad:5m8vazSXB7bF5M"
+    "balad:5m8vazSXB7bF5M",
+    "balad:2UtXNIVFSTRiOn",
+    "balad:21pgmmuFpMAAT7",
+    "balad:2zicgMQnb6s5NX",
+    "balad:1e9vBDRDfQUeB0",
+    "balad:4mC5Xqr4mFDB3a",
+    "balad:1dQ2fRvVf4eOqu",
+    "balad:5nUtAGp0ZxEBMu",
+    "balad:3powj5v7L1eZRp",
+    "balad:5JIB1W7SDnDDh1",
+    "balad:5crqopfFTB0KXg",
+    "balad:4k5cRwJbaDqk1U",
+    "balad:4WLypzXOB9cFsM",
+    "balad:2F6oQuBQ5hqdwO",
+    "balad:1K4fDv7yzb21zu",
+    "balad:PFaF96irssAk54",
+    "balad:Pou5vnxU2p7X7E",
+    "balad:1dFMmiMsGYJ1Rx",
+    "balad:5g2fZ5vyN5guBZ",
+    "balad:435BkrwOk028QY",
+    "balad:PFs9ygjCIukGLD",
+    "balad:5eTK8ptLZqpndx",
+    "balad:3crGiKSXEqgxtj",
+    "balad:64gUkbevmytCkf",
+    "balad:1SrKSyfTWHeCOg",
+    "balad:PCyj8Gbfsi8MAV",
+    "balad:4b8axZt0kzppaB",
+    "balad:375E4144L7etKK",
+    "balad:2jGeLOKxrcNDmu"
   ],
-  "updatedAt": "2026-12-19T17:01:46.195Z"
+  "updatedAt": "2026-12-19T21:15:28.840Z"
 }
