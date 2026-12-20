@@ -1,8 +1,8 @@
 {
-  "baladIdx": 291,
-  "chapshooIdx": 126,
-  "divarIdx": 5,
-  "aparatIdx": 5,
+  "baladIdx": 309,
+  "chapshooIdx": 15,
+  "divarIdx": 11,
+  "aparatIdx": 1,
   "baladRecQueue": [],
   "checkedKeys": [
     "divar:galOJ6E4",
@@ -2963,5 +2963,5 @@
     "chapshoo:%d8%ac%d8%b9%d8%a8%d9%87-%d9%88-%da%a9%d8%a7%d8%b1%d8%aa%d9%86-%d8%b3%d8%a7%d8%b2%db%8c-%d8%a8%d8%a7%d9%82%d8%b1%db%8c",
     "divar:waokjaMJ"
   ],
-  "updatedAt": "2026-12-20T22:52:55.244Z"
+  "updatedAt": "2026-12-20T23:32:16.681Z"
 }
