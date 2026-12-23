@@ -1,8 +1,8 @@
 {
-  "baladIdx": 597,
-  "chapshooIdx": 129,
-  "divarIdx": 7,
-  "aparatIdx": 7,
+  "baladIdx": 615,
+  "chapshooIdx": 18,
+  "divarIdx": 13,
+  "aparatIdx": 3,
   "baladRecQueue": [],
   "checkedKeys": [
     "divar:galOJ6E4",
@@ -2971,7 +2971,12 @@
     "divar:waiEk8ct",
     "divar:waqsqsev",
     "chapshoo:chapkhaneh2021",
-    "divar:warM44V1"
+    "divar:warM44V1",
+    "chapshoo:nima-tablosaz",
+    "chapshoo:kosar-printing",
+    "chapshoo:iranian-publiish",
+    "divar:warI8EWB",
+    "divar:warQa4_J"
   ],
-  "updatedAt": "2026-12-23T11:27:16.638Z"
+  "updatedAt": "2026-12-23T16:53:44.324Z"
 }
