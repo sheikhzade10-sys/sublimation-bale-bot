@@ -1,8 +1,8 @@
 {
-  "baladIdx": 633,
-  "chapshooIdx": 42,
-  "divarIdx": 19,
-  "aparatIdx": 9,
+  "baladIdx": 3,
+  "chapshooIdx": 66,
+  "divarIdx": 5,
+  "aparatIdx": 5,
   "baladRecQueue": [],
   "checkedKeys": [
     "divar:galOJ6E4",
@@ -2977,7 +2977,9 @@
     "chapshoo:iranian-publiish",
     "divar:warI8EWB",
     "divar:warQa4_J",
-    "chapshoo:maroof-chap-mashhad"
+    "chapshoo:maroof-chap-mashhad",
+    "chapshoo:binding-spring",
+    "chapshoo:polyester-lace"
   ],
-  "updatedAt": "2026-12-23T18:58:54.271Z"
+  "updatedAt": "2026-12-23T22:15:10.776Z"
 }
