@@ -1,8 +1,8 @@
 {
-  "baladIdx": 3,
-  "chapshooIdx": 66,
-  "divarIdx": 5,
-  "aparatIdx": 5,
+  "baladIdx": 21,
+  "chapshooIdx": 90,
+  "divarIdx": 11,
+  "aparatIdx": 1,
   "baladRecQueue": [],
   "checkedKeys": [
     "divar:galOJ6E4",
@@ -2979,7 +2979,9 @@
     "divar:warQa4_J",
     "chapshoo:maroof-chap-mashhad",
     "chapshoo:binding-spring",
-    "chapshoo:polyester-lace"
+    "chapshoo:polyester-lace",
+    "chapshoo:kalaks",
+    "chapshoo:raka-chap"
   ],
-  "updatedAt": "2026-12-23T22:15:10.776Z"
+  "updatedAt": "2026-12-24T00:19:50.572Z"
 }
