@@ -1,9 +1,15 @@
 {
-  "baladIdx": 93,
-  "chapshooIdx": 51,
-  "divarIdx": 15,
-  "aparatIdx": 5,
-  "baladRecQueue": [],
+  "baladIdx": 111,
+  "chapshooIdx": 75,
+  "divarIdx": 1,
+  "aparatIdx": 1,
+  "baladRecQueue": [
+    "6cllesnLl12JCT",
+    "4bN2eHFg7hBhrQ",
+    "4Td1t17a6DEngD",
+    "6jZbZUHblDLqcf",
+    "1exySe8ogoyn3K"
+  ],
   "checkedKeys": [
     "divar:galOJ6E4",
     "divar:gaKHg0oV",
@@ -2985,7 +2991,13 @@
     "chapshoo:iran-mehr",
     "chapshoo:novik-ads",
     "chapshoo:chap-shaparak",
-    "divar:gaQPArp2"
+    "divar:gaQPArp2",
+    "chapshoo:%da%86%d8%a7%d9%be-%d8%a7%d9%86%d9%88%d8%a7%d8%b9-%d9%84%db%8c%d8%a8%d9%84-%d9%be%d8%b4%d8%aa-%da%86%d8%b3%d8%a8%d8%af%d8%a7%d8%b1-%d8%b1%d9%88%d9%84-%db%8c%d8%a7%d8%b4%db%8c%d8%aa",
+    "balad:4m1LQedKYgzqga",
+    "balad:43uAVKR62zEJJK",
+    "balad:2EDSaJG0H2ny8O",
+    "balad:6Wv5if45Cpettf",
+    "balad:6QDtTq7qdG7M8A"
   ],
-  "updatedAt": "2026-12-24T17:15:29.165Z"
+  "updatedAt": "2026-12-24T17:57:15.085Z"
 }
