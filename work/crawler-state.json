@@ -1,8 +1,8 @@
 {
-  "baladIdx": 39,
-  "chapshooIdx": 114,
-  "divarIdx": 17,
-  "aparatIdx": 7,
+  "baladIdx": 57,
+  "chapshooIdx": 3,
+  "divarIdx": 3,
+  "aparatIdx": 3,
   "baladRecQueue": [],
   "checkedKeys": [
     "divar:galOJ6E4",
@@ -2983,7 +2983,8 @@
     "chapshoo:kalaks",
     "chapshoo:raka-chap",
     "chapshoo:iran-mehr",
-    "chapshoo:novik-ads"
+    "chapshoo:novik-ads",
+    "chapshoo:chap-shaparak"
   ],
-  "updatedAt": "2026-12-24T03:43:41.675Z"
+  "updatedAt": "2026-12-24T08:49:59.253Z"
 }
