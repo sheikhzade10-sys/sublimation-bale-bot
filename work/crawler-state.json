@@ -1,8 +1,8 @@
 {
-  "baladIdx": 345,
-  "chapshooIdx": 117,
-  "divarIdx": 19,
-  "aparatIdx": 9,
+  "baladIdx": 363,
+  "chapshooIdx": 6,
+  "divarIdx": 5,
+  "aparatIdx": 5,
   "baladRecQueue": [],
   "checkedKeys": [
     "divar:galOJ6E4",
@@ -3007,7 +3007,12 @@
     "divar:wat4E9YV",
     "chapshoo:nami-chap-print",
     "chapshoo:true-pack-box",
-    "chapshoo:%da%86%d8%a7%d9%be%da%a9%d8%a7%d8%ba%d8%b0%d8%8c-%da%86%d8%a7%d9%be-%d9%be%d8%a7%d8%b1%da%86%d9%87%d8%8c-%da%86%d8%a7%d9%be-%d9%84%db%8c%d9%88%d8%a7%d9%86%d8%8c-%d8%8c%d8%ad%da%a9%d8%a7%da%a9%db%8c"
+    "chapshoo:%da%86%d8%a7%d9%be%da%a9%d8%a7%d8%ba%d8%b0%d8%8c-%da%86%d8%a7%d9%be-%d9%be%d8%a7%d8%b1%da%86%d9%87%d8%8c-%da%86%d8%a7%d9%be-%d9%84%db%8c%d9%88%d8%a7%d9%86%d8%8c-%d8%8c%d8%ad%da%a9%d8%a7%da%a9%db%8c",
+    "divar:wav0ZDIw",
+    "divar:wavAJCQZ",
+    "divar:wav4li7r",
+    "chapshoo:%d9%87%d8%af%d8%a7%db%8c%d8%a7%db%8c-%d8%aa%d8%a8%d9%84%db%8c%d8%ba%d8%a7%d8%aa%db%8c-%d8%8c-%d8%b3%d8%b1%d8%b1%d8%b3%db%8c%d8%af%d8%8c-%d8%aa%d9%82%d9%88%db%8c%d9%85-%d8%b1%d9%88%d9%85%db%8c%d8%b2",
+    "chapshoo:%da%86%d8%a7%d9%be%d8%8c-%d8%a8%d8%b3%d8%aa%d9%87-%d8%a8%d9%86%d8%af%db%8c%d8%8c-%d9%87%d8%af%d8%a7%db%8c%d8%a7%db%8c-%d8%aa%d8%a8%d9%84%db%8c%d8%ba%d8%a7%d8%aa%db%8c-%d8%b3%d8%a7%d8%b1%db%8c"
   ],
-  "updatedAt": "2026-12-26T12:59:16.025Z"
+  "updatedAt": "2026-12-26T16:59:29.566Z"
 }
