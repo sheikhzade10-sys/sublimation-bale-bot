@@ -1,8 +1,8 @@
 {
-  "baladIdx": 309,
-  "chapshooIdx": 69,
-  "divarIdx": 7,
-  "aparatIdx": 7,
+  "baladIdx": 327,
+  "chapshooIdx": 93,
+  "divarIdx": 13,
+  "aparatIdx": 3,
   "baladRecQueue": [],
   "checkedKeys": [
     "divar:galOJ6E4",
@@ -3008,5 +3008,5 @@
     "chapshoo:nami-chap-print",
     "chapshoo:true-pack-box"
   ],
-  "updatedAt": "2026-12-26T05:50:20.144Z"
+  "updatedAt": "2026-12-26T10:39:22.678Z"
 }
