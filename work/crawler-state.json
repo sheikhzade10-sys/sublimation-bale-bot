@@ -1,8 +1,8 @@
 {
-  "baladIdx": 291,
-  "chapshooIdx": 45,
-  "divarIdx": 1,
-  "aparatIdx": 1,
+  "baladIdx": 309,
+  "chapshooIdx": 69,
+  "divarIdx": 7,
+  "aparatIdx": 7,
   "baladRecQueue": [],
   "checkedKeys": [
     "divar:galOJ6E4",
@@ -3004,7 +3004,9 @@
     "balad:77ffYzGLBBb1Z6",
     "balad:2Fi8sNFJ6Dkudo",
     "divar:wauUIMZP",
-    "divar:wat4E9YV"
+    "divar:wat4E9YV",
+    "chapshoo:nami-chap-print",
+    "chapshoo:true-pack-box"
   ],
-  "updatedAt": "2026-12-26T03:24:51.602Z"
+  "updatedAt": "2026-12-26T05:50:20.144Z"
 }
