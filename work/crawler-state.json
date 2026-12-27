@@ -1,8 +1,8 @@
 {
-  "baladIdx": 471,
-  "chapshooIdx": 15,
-  "divarIdx": 1,
-  "aparatIdx": 1,
+  "baladIdx": 489,
+  "chapshooIdx": 39,
+  "divarIdx": 7,
+  "aparatIdx": 7,
   "baladRecQueue": [],
   "checkedKeys": [
     "divar:galOJ6E4",
@@ -3020,7 +3020,9 @@
     "chapshoo:soltanei-sellfile",
     "divar:wav0v3n3",
     "divar:wafQ795v",
-    "divar:waw4kN04"
+    "divar:waw4kN04",
+    "divar:wawQerYO",
+    "divar:wawENHFK"
   ],
-  "updatedAt": "2026-12-27T07:49:21.653Z"
+  "updatedAt": "2026-12-27T13:12:55.458Z"
 }
