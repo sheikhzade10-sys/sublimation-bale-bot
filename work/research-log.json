@@ -1,5 +1,20 @@
 [
   {
+    "cycleId": "CYCLE-0069",
+    "timestamp": "2026-12-27T23:50:32.521Z",
+    "isoTimestamp": "2026-12-27T23:50:32.521Z",
+    "targetCity": "کرمان",
+    "sourcesChecked": [
+      "https://chapshoo.com/ad/%da%86%d8%a7%d9%be-%d9%88%d8%b7%d9%86/"
+    ],
+    "newLeadsAdded": 1,
+    "newProspectsAdded": 0,
+    "newSourcesAdded": 0,
+    "newCreativeIdea": "پایش زنده چندمنبعی با حافظه پایدار نشانگر: API مستقیم نقشه بلد (۶۴۸ جست‌وجوی شهری + پیشنهادهای مرتبط)، خزنده عمیق چاپشو (۱۱۰ صفحه)، API دیوار و API آپارات",
+    "limitations": "سهمیه حداقل ۲ کارت جدید در این نوبت تکمیل شد (1 کارت جدید ثبت و به بله ارسال شد).",
+    "nextStep": "توقف ۲ ساعته و شروع نوبت بعدی رأس ۲ ساعت آینده"
+  },
+  {
     "cycleId": "CYCLE-0068",
     "timestamp": "2026-12-26T12:59:16.031Z",
     "isoTimestamp": "2026-12-26T12:59:16.031Z",
