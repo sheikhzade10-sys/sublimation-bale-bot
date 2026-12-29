@@ -1,8 +1,8 @@
 {
-  "baladIdx": 57,
-  "chapshooIdx": 57,
-  "divarIdx": 19,
-  "aparatIdx": 9,
+  "baladIdx": 75,
+  "chapshooIdx": 81,
+  "divarIdx": 5,
+  "aparatIdx": 5,
   "baladRecQueue": [],
   "checkedKeys": [
     "divar:galOJ6E4",
@@ -3036,7 +3036,11 @@
     "divar:wayAkUE3",
     "divar:way8Qf-5",
     "divar:wayItQEH",
-    "chapshoo:%da%86%d8%a7%d9%be%da%86%db%8c-%d8%ad%d8%b1%d9%81%d9%87-%d8%a7%db%8c-%d8%af%d8%b3%d8%aa%da%af%d8%a7%d9%87-%d8%b1%d9%88%d8%aa%d9%88-%da%af%d8%b1%d8%a7%d9%88%d8%b1%d8%8c%d8%a8%d8%b1%d8%b4-%da%a9%d8%a7"
+    "chapshoo:%da%86%d8%a7%d9%be%da%86%db%8c-%d8%ad%d8%b1%d9%81%d9%87-%d8%a7%db%8c-%d8%af%d8%b3%d8%aa%da%af%d8%a7%d9%87-%d8%b1%d9%88%d8%aa%d9%88-%da%af%d8%b1%d8%a7%d9%88%d8%b1%d8%8c%d8%a8%d8%b1%d8%b4-%da%a9%d8%a7",
+    "divar:waz0m-LV",
+    "divar:waz0m-LV",
+    "divar:wazc20u-",
+    "divar:wazEJi-F"
   ],
-  "updatedAt": "2026-12-29T12:29:37.504Z"
+  "updatedAt": "2026-12-29T13:59:39.272Z"
 }
